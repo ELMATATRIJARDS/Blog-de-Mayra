@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Blog de Miss Mayra</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<header>
+    <h1>🍀 Blog de Miss Mayra</h1>
+    <nav>
+        <button onclick="mostrar('numeros')">1️⃣ Números</button>
+        <button onclick="mostrar('verduras')">🥦 Verduras</button>
+        <button onclick="mostrar('juego-numeros')">🎮 Une Según Cantidad</button>
+    </nav>
+</header>
+
+<!-- ============================= -->
+<!-- 🔢 SECCIÓN NÚMEROS -->
+<!-- ============================= -->
+<section id="numeros" class="seccion">
+    <h2>🔢 Números del 1 al 5</h2>
+    <div class="contenedor-numeros">
+        <div class="tarjeta-numero" onclick="playSound('num1')">
+            <img src="img/numeros 1.webp" alt="Número 1">
+            <button>UNO</button>
+            <audio id="num1" src="sonidos/uno.mp3"></audio>
+        </div>
+        <div class="tarjeta-numero" onclick="playSound('num2')">
+            <img src="img/numeros 2.webp" alt="Número 2">
+            <button>DOS</button>
+            <audio id="num2" src="sonidos/dos.mp3"></audio>
+        </div>
+        <div class="tarjeta-numero" onclick="playSound('num3')">
+            <img src="img/numeros 3.jpg" alt="Número 3">
+            <button>TRES</button>
+            <audio id="num3" src="sonidos/tres.mp3"></audio>
+        </div>
+        <div class="tarjeta-numero" onclick="playSound('num4')">
+            <img src="img/numero 4.jpg" alt="Número 4">
+            <button>CUATRO</button>
+            <audio id="num4" src="sonidos/cuatro.mp3"></audio>
+        </div>
+        <div class="tarjeta-numero" onclick="playSound('num5')">
+            <img src="img/nuemro 5.png" alt="Número 5">
+            <button>CINCO</button>
+            <audio id="num5" src="sonidos/cinco.mp3"></audio>
+        </div>
+    </div>
+</section>
+
+<!-- ============================= -->
+<!-- 🥦 SECCIÓN VERDURAS -->
+<!-- ============================= -->
+<section id="verduras" class="seccion oculto">
+    <h2>🥦 Aprende las verduras</h2>
+    <div class="contenedor-verduras">
+        <div class="tarjeta" onclick="playSound('zanahoria')">
+            <img src="img/zanahoria.jpg">
+            <button>ZANAHORIA</button>
+            <audio id="zanahoria" src="sonidos/zanahoria.mp3"></audio>
+        </div>
+        <div class="tarjeta" onclick="playSound('brocoli')">
+            <img src="img/brocoli.jpg">
+            <button>BRÓCOLI</button>
+            <audio id="brocoli" src="sonidos/brocoli.mp3"></audio>
+        </div>
+        <div class="tarjeta" onclick="playSound('tomate')">
+            <img src="img/tomate.jpg">
+            <button>TOMATE</button>
+            <audio id="tomate" src="sonidos/tomate.mp3"></audio>
+        </div>
+        <div class="tarjeta" onclick="playSound('papa')">
+            <img src="img/papa.avif">
+            <button>PAPA</button>
+            <audio id="papa" src="sonidos/papa.mp3"></audio>
+        </div>
+        <div class="tarjeta" onclick="playSound('pepino')">
+            <img src="img/pepino.jpg">
+            <button>PEPINO</button>
+            <audio id="pepino" src="sonidos/pepino.mp3"></audio>
+        </div>
+    </div>
+</section>
+
+
+<!-- ============================= -->
+<!-- 🎮 JUEGO NÚMEROS CON OBJETOS -->
+<!-- ============================= -->
+<section id="juego-numeros" class="seccion oculto">
+    <h2>🎮 Une el número con la cantidad correcta</h2>
+    <div id="game-container">
+        <div class="columna" id="col-izq-numeros"></div>
+        <div class="columna" id="col-der-objetos"></div>
+    </div>
+</section>
+
+<!-- ============================= -->
+<!-- 🌐 BLOGS Y COMENTARIOS -->
+<!-- ============================= -->
+<div id="extras">
+    <div id="blogs">
+        <h2>📚 Blogs recomendados</h2>
+        <ul>
+            <li><a href="https://laclasedemiren.blogspot.com/" target="_blank">La Clase de Miren</a></li>
+
+        </ul>
+    </div>
+
+    <div id="comentarios-globales">
+        <h2>⭐ Comentarios y Calificaciones</h2>
+        <div class="comentario-formulario">
+            <textarea id="coment-text" placeholder="Escribe tu comentario..."></textarea>
+            <br>
+            <label>Calificación:</label>
+            <select id="coment-stars">
+                <option value="0">0 ⭐</option>
+                <option value="1">1 ⭐</option>
+                <option value="2">2 ⭐</option>
+                <option value="3">3 ⭐</option>
+                <option value="4">4 ⭐</option>
+                <option value="5">5 ⭐</option>
+            </select>
+            <button onclick="guardarComentario()">Enviar</button>
+        </div>
+        <div id="lista-comentarios"></div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
